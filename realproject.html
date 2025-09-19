@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Water Logging Visualization</title>
+  <style>
+    body {
+      font-family: Arial , sans-serif;
+      display:flex;
+      margin:0;
+      padding:10;
+      background:linear-gradident(135deg,#74ebd5 0%, #ACB6E5 100%);
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+
+
+
+    }
+    .form-container {
+      background:rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 450px;
+      text-align:center;
+      backdrop-filter:blur(8px);
+
+    }
+    h2 {
+      text-align:center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      background: #C8A2C8;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+
+    }
+    button:hover {
+      background: #B784B7;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Report Water Logging Issue</h2>
+    <form action="#" method="post">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" placeholder="Enter location" required>
+
+     
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" placeholder="Describe the issue..." required></textarea>
+
+      <label for="photo">Attach Photo</label>
+      <input type="file" id="photo" name="photo" accept="image/*">
+
+      <button type="submit">Submit Report</button>
+    </form>
+  </div>
+
+</body>
+</html>
